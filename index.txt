@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "Contenido diferente desde la rama 2" 
+=======
+"Contenido exclusivo de la rama 1" 
+>>>>>>> rama1
